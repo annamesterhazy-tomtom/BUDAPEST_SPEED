@@ -1,0 +1,56 @@
+[
+  {
+    "district": "I",
+    "display_name": "Budavar",
+    "official_url": "https://budavar.hu/hirek/"
+  },
+  { "district": "VII",
+    "display_name": "Erzsebetvaros", 
+	"official_url": "https://www.erzsebetvaros.hu/articles" },
+  {
+    "district": "VIII",
+    "display_name": "Jozsefvaros",
+    "official_url": "https://jozsefvaros.hu/otthon/hirdetotabla/",
+    "extra_urls": [
+      "https://jozsefvarosujsag.hu/kategoria/hirek/",
+      "https://rev8.hu/projektek"
+    ]
+  },
+  {
+    "district": "IX",
+    "display_name": "Ferencvaros",
+    "official_url": "https://www.ferencvaros.hu/aktualitasok",
+    "extra_urls": [
+      "https://kilences.hu"
+    ]
+  },
+  {
+    "district": "XIII",
+    "display_name": "Budapest13",
+    "official_url": "https://www.budapest13.hu/hirek/"
+  },
+  
+  {
+    "district": "XI",
+    "display_name": "Ujbuda",
+    "official_url": "https://ujbudaonline.hu/2026/"
+  },
+  {
+    "district": "XIV",
+    "display_name": "Zuglo",
+    "official_url": "https://www.zuglo.hu/category/hirek/"
+  },
+  {
+    "district": "XVII",
+    "display_name": "Rakosmente",
+    "official_url": "https://rakosmente.hu/article-lists/hireink"
+  },
+  
+  
+  
+  {
+    "district": "CITY",
+    "display_name": "BudapestKozut",
+    "official_url": "https://www.budapestkozut.hu/hirek-es-kozlemenyek/"
+  }
+]

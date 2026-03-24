@@ -1,0 +1,45 @@
+{
+  "schedule": {
+    "timezone": "Europe/Budapest",
+    "rrule": "FREQ=WEEKLY;BYDAY=MO;BYHOUR=10;BYMINUTE=0"
+  },
+  "paths": {
+    "source_registry": ".\\config\\district-sources.json",
+    "state_file": ".\\data\\state.json",
+    "output_workbook": "C:\\00PROJECTS\\AI_AGENTS\\BUDAPEST_SPEED.xlsx"
+  },
+  "worksheet_name": "links",
+  "crawl": {
+    "timeout_seconds": 12,
+    "max_seed_pages_per_source": 8,
+    "max_pages_per_source": 120,
+    "max_matches_per_source": 20,
+    "max_depth_per_source": 4,
+    "lookback_days_recent": 180,
+    "lookback_days_backfill": 730,
+    "user_agent": "BudapestSpeedMonitor/1.0 (+local powershell crawler)"
+  },
+  "filtering": {
+    "keywords": [
+      
+      "sebesség korlátozás",
+      "sebesség csökkentés",
+      "sebesség változás",
+      "tempó 30",
+      "30-as zóna",
+      "30 km/h",
+      "kilométer/óra",
+      "forgalomkorlátozás",
+      "lassítának a forgalmat",
+      "lakópihenő övezet",
+      "sebességhatár",
+      "gyorshajtás"
+    ]
+  },
+  "openai": {
+    "enabled": true,
+    "model": "gpt-5-mini-2025-08-07",
+    "reasoning_effort": "low",
+    "base_url": "https://api.openai.com/v1/responses"
+  }
+}
